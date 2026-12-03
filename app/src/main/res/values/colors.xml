@@ -2,4 +2,17 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+
+    <color name="background">#FDF5F0</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="input">#F5EAE4</color>
+    <color name="primary">#DB7A5B</color>
+    <color name="primary_light">#FCE6DB</color>
+    <color name="text">#2E2724</color>
+    <color name="text_secondary">#8A7F7A</color>
+    <color name="hint">#B5AAA4</color>
+    <color name="divider">#EADFD8</color>
+    <color name="green">#6BA368</color>
+    <color name="error">#C8473D</color>
 </resources>

@@ -1,4 +1,4 @@
-package com.example.myapplication;
+package com.nhom2.quanlychitieu;
 
 import android.os.Bundle;
 

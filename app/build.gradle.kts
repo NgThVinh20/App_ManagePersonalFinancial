@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myapplication"
+    namespace = "com.nhom2.quanlychitieu"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.myapplication"
+        applicationId = "com.nhom2.quanlychitieu"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

@@ -1,3 +1,40 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Personal Financial TLU</string>
+    <string name="slogan">Quản lý tài chính an nhiên, rõ ràng mỗi ngày</string>
+
+    <!-- Đăng nhập -->
+    <string name="login_title">Đăng nhập</string>
+    <string name="label_gmail">Gmail</string>
+    <string name="label_password">Mật khẩu</string>
+    <string name="hint_gmail">linh.nguyen@gmail.com</string>
+    <string name="hint_password">••••••••</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="no_account">Chưa có tài khoản?</string>
+    <string name="go_register">Đăng ký ngay</string>
+    <string name="msg_login_success">Xin chào %1$s</string>
+    <string name="msg_forgot_password">Tính năng lấy lại mật khẩu sẽ có ở phiên bản sau</string>
+
+    <!-- Đăng ký -->
+    <string name="register_title">Tạo tài khoản mới</string>
+    <string name="register_subtitle">Bắt đầu hành trình tài chính tự tại cùng Personal Financial TLU</string>
+    <string name="label_full_name">Họ và tên</string>
+    <string name="hint_full_name">Nguyễn Thùy Linh</string>
+    <string name="helper_password">Tối thiểu 8 ký tự</string>
+    <string name="agree_terms">Tôi đồng ý với Điều khoản sử dụng &amp; Chính sách bảo mật</string>
+    <string name="btn_register">Đăng ký</string>
+    <string name="have_account">Đã có tài khoản?</string>
+    <string name="go_login">Đăng nhập</string>
+    <string name="msg_register_success">Đăng ký thành công, mời bạn đăng nhập</string>
+    <string name="cd_back">Quay lại</string>
+
+    <!-- Lỗi -->
+    <string name="err_gmail_empty">Vui lòng nhập Gmail</string>
+    <string name="err_gmail_invalid">Chỉ chấp nhận địa chỉ Gmail, ví dụ ten@gmail.com</string>
+    <string name="err_password_empty">Vui lòng nhập mật khẩu</string>
+    <string name="err_password_short">Mật khẩu phải có ít nhất 8 ký tự</string>
+    <string name="err_full_name_empty">Vui lòng nhập họ tên</string>
+    <string name="err_terms">Bạn cần đồng ý với Điều khoản sử dụng để tiếp tục</string>
+    <string name="err_login_failed">Sai Gmail hoặc mật khẩu</string>
+    <string name="err_gmail_taken">Gmail này đã được đăng ký</string>
 </resources>
